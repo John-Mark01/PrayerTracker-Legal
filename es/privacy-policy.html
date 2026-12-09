@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de privacidad - Pray: Christian Prayer Tracker</title>
+    <link rel="alternate" hreflang="en" href="https://prayprayertracker.eu/privacy-policy.html">
+    <link rel="alternate" hreflang="de" href="https://prayprayertracker.eu/de/privacy-policy.html">
+    <link rel="alternate" hreflang="fr" href="https://prayprayertracker.eu/fr/privacy-policy.html">
+    <link rel="alternate" hreflang="es" href="https://prayprayertracker.eu/es/privacy-policy.html">
+    <link rel="alternate" hreflang="pt" href="https://prayprayertracker.eu/pt/privacy-policy.html">
+    <link rel="alternate" hreflang="x-default" href="https://prayprayertracker.eu/privacy-policy.html">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f7;
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .container {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #1d1d1f;
+            font-size: 32px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        h2 {
+            color: #1d1d1f;
+            font-size: 24px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        h3 {
+            color: #1d1d1f;
+            font-size: 18px;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #515154;
+        }
+
+        ul {
+            margin-bottom: 15px;
+            margin-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            color: #515154;
+        }
+
+        .last-updated {
+            color: #86868b;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        .highlight {
+            background: #f5f5f7;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            border-left: 4px solid #00A0D7;
+        }
+
+        a {
+            color: #00A0D7;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #d2d2d7;
+            color: #86868b;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+
+            h2 {
+                font-size: 22px;
+            }
+        }
+
+        .lang-switch {
+            display: flex;
+            justify-content: flex-end;
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        .lang-switch details {
+            position: relative;
+        }
+
+        .lang-switch summary {
+            list-style: none;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 14px;
+            border-radius: 999px;
+            background: #f5f5f7;
+            border: 1px solid #d2d2d7;
+            font-size: 14px;
+            font-weight: 500;
+            color: #1d1d1f;
+            user-select: none;
+        }
+
+        .lang-switch summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .lang-switch summary::after {
+            content: "\25BE";
+            font-size: 12px;
+            color: #86868b;
+        }
+
+        .lang-switch summary:hover,
+        .lang-switch details[open] summary {
+            border-color: #00A0D7;
+        }
+
+        .lang-switch ul {
+            position: absolute;
+            right: 0;
+            top: calc(100% + 6px);
+            min-width: 170px;
+            margin: 0;
+            padding: 6px;
+            list-style: none;
+            background: #fff;
+            border: 1px solid #d2d2d7;
+            border-radius: 10px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+            z-index: 10;
+        }
+
+        .lang-switch li {
+            margin: 0;
+        }
+
+        .lang-switch a {
+            display: block;
+            padding: 8px 12px;
+            border-radius: 6px;
+            color: #1d1d1f;
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        .lang-switch a:hover {
+            background: #f5f5f7;
+            text-decoration: none;
+        }
+
+        .lang-switch a[aria-current] {
+            color: #00A0D7;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav class="lang-switch" aria-label="Idioma">
+            <details>
+                <summary>&#127760; Español</summary>
+                <ul>
+                    <li><a href="../privacy-policy.html" hreflang="en" lang="en">English</a></li>
+                    <li><a href="../de/privacy-policy.html" hreflang="de" lang="de">Deutsch</a></li>
+                    <li><a href="../fr/privacy-policy.html" hreflang="fr" lang="fr">Français</a></li>
+                    <li><a href="privacy-policy.html" hreflang="es" lang="es" aria-current="page">Español</a></li>
+                    <li><a href="../pt/privacy-policy.html" hreflang="pt" lang="pt">Português</a></li>
+                </ul>
+            </details>
+        </nav>
+
+        <h1>Política de privacidad</h1>
+        <p class="last-updated">Última actualización: 27 de marzo de 2026<br><em>Esta traducción se ofrece solo a título informativo. En caso de discrepancia, prevalecerá la versión en inglés.</em></p>
+
+        <div class="highlight">
+            <p><strong>Su privacidad es importante:</strong> Pray: Christian Prayer Tracker está diseñada pensando en la privacidad. Todos sus datos de oración permanecen en su dispositivo y se sincronizan de forma privada con su cuenta de iCloud (si está activada). No recopilamos, no accedemos ni compartimos su información personal con terceros.</p>
+        </div>
+
+        <h2>1. Introducción</h2>
+        <p>Bienvenido a Pray: Christian Prayer Tracker («nosotros», «nuestro» o «nos»). Esta Política de privacidad explica cómo tratamos su información cuando utiliza nuestra aplicación móvil para iOS Pray: Christian Prayer Tracker (la «App»).</p>
+        <p>Nos comprometemos a proteger su privacidad. Esta política describe qué datos recopilamos, cómo los usamos y cuáles son sus derechos respecto a su información.</p>
+
+        <h2>2. Información que recopilamos</h2>
+
+        <h3>2.1 Información que usted proporciona</h3>
+        <p>Prayer Tracker almacena la siguiente información de forma local en su dispositivo:</p>
+        <ul>
+            <li><strong>Peticiones de oración:</strong> títulos, subtítulos, iconos, colores y marcas de tiempo de las oraciones que crea</li>
+            <li><strong>Registros de oración:</strong> constancia de cuándo oró, incluidas marcas de tiempo y notas opcionales</li>
+            <li><strong>Alarmas de oración:</strong> horas de recordatorio, duraciones y preferencias de notificación</li>
+            <li><strong>Estadísticas:</strong> sus rachas de oración, el total de registros y el historial de actividad</li>
+            <li><strong>Ajustes de la App:</strong> sus preferencias de notificaciones, integración con el calendario y comportamiento de la App</li>
+        </ul>
+        <p><strong>Importante:</strong> todos estos datos se almacenan localmente en su dispositivo mediante el framework SwiftData de Apple y, opcionalmente, se sincronizan con su almacenamiento privado de iCloud. No tenemos acceso a estos datos y no se transmiten a nuestros servidores ni a terceros.</p>
+
+        <h3>2.2 Información que no recopilamos</h3>
+        <p>De forma expresa, <strong>no recopilamos</strong>:</p>
+        <ul>
+            <li>Información de identificación personal (nombre, correo electrónico, número de teléfono)</li>
+            <li>Datos de ubicación</li>
+            <li>Estadísticas analíticas o de uso</li>
+            <li>Información del dispositivo más allá de lo que iOS requiere para el funcionamiento de la App</li>
+            <li>El contenido de sus oraciones o de sus notas de oración</li>
+        </ul>
+
+        <h3>2.3 Información recopilada automáticamente</h3>
+        <p>No utilizamos servicios de análisis ni recopilamos datos de uso generados automáticamente.</p>
+
+        <h2>3. Cómo usamos su información</h2>
+        <p>La información almacenada localmente en su dispositivo se utiliza únicamente para:</p>
+        <ul>
+            <li>Mostrar su lista de oraciones y su historial de oración</li>
+            <li>Enviar notificaciones locales para las alarmas de oración</li>
+            <li>Crear eventos de calendario opcionales para sus momentos de oración</li>
+            <li>Mostrar información de oración en widgets y Actividades en Vivo</li>
+            <li>Calcular estadísticas y rachas de oración</li>
+        </ul>
+
+        <h2>4. Almacenamiento y seguridad de los datos</h2>
+
+        <h3>4.1 Almacenamiento local</h3>
+        <p>Todos sus datos de oración se almacenan localmente en su dispositivo mediante:</p>
+        <ul>
+            <li><strong>SwiftData:</strong> el framework seguro de persistencia de datos de Apple</li>
+            <li><strong>Contenedor App Group:</strong> almacenamiento compartido seguro que permite a la App principal, a los widgets y a las Actividades en Vivo acceder a sus datos de oración</li>
+            <li><strong>UserDefaults:</strong> para las preferencias y los ajustes de la App</li>
+        </ul>
+
+        <h3>4.2 Sincronización con iCloud (opcional)</h3>
+        <p>Prayer Tracker ofrece sincronización opcional con iCloud mediante el framework CloudKit de Apple para mantener sus datos de oración sincronizados en todos sus dispositivos Apple (iPhone, iPad, Mac).</p>
+        <ul>
+            <li><strong>Cómo funciona:</strong> si ha iniciado sesión en iCloud en su dispositivo, sus datos de oración se sincronizarán automáticamente con su almacenamiento privado de iCloud y aparecerán en todos sus dispositivos con la misma cuenta de iCloud</li>
+            <li><strong>Privacidad:</strong> sus datos se almacenan en su contenedor privado de CloudKit; no tenemos acceso a ellos</li>
+            <li><strong>Control:</strong> puede desactivar la sincronización con iCloud cerrando sesión en iCloud desde los Ajustes de iOS</li>
+            <li><strong>Seguridad:</strong> el servicio CloudKit de Apple cifra todos los datos en tránsito y en reposo</li>
+        </ul>
+        <p>El tratamiento de los datos de iCloud se rige por la política de privacidad de Apple: <a href="https://www.apple.com/legal/privacy/" target="_blank">https://www.apple.com/legal/privacy/</a></p>
+
+        <h3>4.3 Copia de seguridad de iCloud</h3>
+        <p>Además de la sincronización con iCloud, si tiene activada la copia de seguridad de iCloud en su dispositivo, sus datos de oración también pueden incluirse en dicha copia de seguridad. Esto se controla desde los ajustes de iOS.</p>
+
+        <h3>4.4 Seguridad de los datos</h3>
+        <p>Adoptamos medidas razonables para proteger sus datos:</p>
+        <ul>
+            <li>Todos los datos se almacenan mediante los mecanismos de almacenamiento seguro de Apple</li>
+            <li>Los datos de la App están protegidos por las funciones de seguridad integradas de iOS</li>
+            <li>No transmitimos sus datos de oración a través de Internet</li>
+        </ul>
+
+        <h2>5. Permisos que solicitamos</h2>
+
+        <h3>5.1 Notificaciones</h3>
+        <p><strong>Finalidad:</strong> enviarle recordatorios locales para sus alarmas de oración a las horas que programe.</p>
+        <p><strong>A qué accedemos:</strong> al permiso para mostrar notificaciones en su dispositivo.</p>
+        <p><strong>Lo que no hacemos:</strong> no enviamos notificaciones push desde un servidor. Todas las notificaciones se generan localmente en su dispositivo.</p>
+
+        <h3>5.2 Acceso al calendario (opcional)</h3>
+        <p><strong>Finalidad:</strong> crear eventos de calendario recurrentes para sus momentos de oración si decide activar esta función.</p>
+        <p><strong>A qué accedemos:</strong> al permiso para crear y gestionar eventos en el calendario de su dispositivo.</p>
+        <p><strong>Lo que no hacemos:</strong> solo creamos los eventos que usted solicita expresamente. No leemos, modificamos ni eliminamos otros eventos del calendario.</p>
+
+        <h2>6. Servicios de terceros</h2>
+
+        <h3>6.1 RevenueCat (compras dentro de la app)</h3>
+        <p>Utilizamos RevenueCat para procesar las compras dentro de la app y las suscripciones (cuando estén disponibles). Cuando realiza una compra:</p>
+        <ul>
+            <li>RevenueCat recibe de Apple la información de la transacción</li>
+            <li>RevenueCat procesa su compra para verificar el estado de la suscripción</li>
+            <li>La política de privacidad de RevenueCat rige cómo tratan estos datos: <a href="https://www.revenuecat.com/privacy" target="_blank">https://www.revenuecat.com/privacy</a></li>
+        </ul>
+        <p>No recibimos ni almacenamos su información de pago. Apple gestiona de forma segura todo el procesamiento de pagos.</p>
+
+        <h3>6.2 Servicios de Apple</h3>
+        <p>La App utiliza frameworks y servicios estándar de iOS:</p>
+        <ul>
+            <li><strong>App Store:</strong> para la distribución de la App y las compras dentro de la app</li>
+            <li><strong>CloudKit:</strong> para la sincronización opcional con iCloud entre sus dispositivos</li>
+            <li><strong>Notificaciones:</strong> para los recordatorios locales de oración</li>
+            <li><strong>Calendario:</strong> para la integración opcional con el calendario</li>
+            <li><strong>WidgetKit:</strong> para los widgets de la pantalla de inicio</li>
+            <li><strong>Actividades en Vivo:</strong> para los temporizadores de oración en la Dynamic Island y en la pantalla bloqueada</li>
+            <li><strong>TipKit:</strong> para mostrar consejos y orientación útiles dentro de la App</li>
+        </ul>
+        <p>Estos servicios están sujetos a la política de privacidad de Apple: <a href="https://www.apple.com/legal/privacy/" target="_blank">https://www.apple.com/legal/privacy/</a></p>
+
+        <h2>7. Intercambio y divulgación de datos</h2>
+        <p>No vendemos, intercambiamos ni transferimos de ningún otro modo su información a terceros. Sus datos de oración nunca salen de su dispositivo, salvo:</p>
+        <ul>
+            <li>Cuando se sincronizan con su almacenamiento privado de iCloud mediante CloudKit (si ha iniciado sesión en iCloud)</li>
+            <li>Cuando se incluyen en su copia de seguridad de iCloud (si está activada en los ajustes de iOS)</li>
+            <li>Cuando usted comparte expresamente estadísticas o contenido mediante la hoja de compartir de iOS</li>
+        </ul>
+        <p>No tenemos acceso a sus datos ni a sus copias de seguridad de iCloud. Podemos divulgar información si la ley lo exige o para proteger nuestros derechos, pero como no recopilamos sus datos, no hay nada que divulgar.</p>
+
+        <h2>8. Sus derechos y opciones</h2>
+
+        <h3>8.1 Acceso y control</h3>
+        <p>Usted tiene control total sobre sus datos:</p>
+        <ul>
+            <li><strong>Ver datos:</strong> todos sus datos son visibles dentro de la App</li>
+            <li><strong>Editar datos:</strong> puede editar o eliminar cualquier petición, registro o alarma de oración en cualquier momento</li>
+            <li><strong>Exportar datos:</strong> puede exportar sus estadísticas de oración mediante las funciones para compartir de la App</li>
+        </ul>
+
+        <h3>8.2 Eliminar sus datos</h3>
+        <p>Para eliminar de forma permanente todos sus datos:</p>
+        <ol>
+            <li>Elimine oraciones, registros o alarmas individuales dentro de la App, O</li>
+            <li>Elimine la app Prayer Tracker de su dispositivo; esto borra todos los datos almacenados localmente</li>
+        </ol>
+        <p>Si ha realizado una copia de seguridad de sus datos en iCloud, es posible que deba gestionar las copias de seguridad por separado desde los Ajustes de iOS.</p>
+
+        <h3>8.3 Gestionar los permisos</h3>
+        <p>Puede revocar los permisos en cualquier momento:</p>
+        <ul>
+            <li><strong>Sincronización con iCloud:</strong> Ajustes → [Su nombre] → iCloud (cierre sesión para desactivar la sincronización)</li>
+            <li><strong>Notificaciones:</strong> Ajustes → Prayer Tracker → Notificaciones</li>
+            <li><strong>Calendario:</strong> Ajustes → Prayer Tracker → Calendarios</li>
+        </ul>
+        <p>La App le avisará en sus ajustes si no ha iniciado sesión en iCloud y la sincronización de datos no está disponible.</p>
+
+        <h2>9. Privacidad de los menores</h2>
+        <p>Pray: Christian Prayer Tracker no recopila a sabiendas información de menores de 13 años. La App no requiere registro y no recopila información personal. Los padres y tutores pueden usar la App con sus hijos o para ellos, y todos los datos permanecen en el dispositivo.</p>
+
+        <h2>10. Usuarios internacionales</h2>
+        <p>Pray: Christian Prayer Tracker se desarrolla y opera desde Europa. Dado que todos los datos se almacenan localmente en su dispositivo y, opcionalmente, en su almacenamiento privado de iCloud, se aplican las leyes de protección de datos de su país o región. No transferimos datos a otros países ni a nuestros servidores.</p>
+
+        <h2>11. Cambios en esta Política de privacidad</h2>
+        <p>Podemos actualizar esta Política de privacidad periódicamente. Cuando lo hagamos:</p>
+        <ul>
+            <li>Actualizaremos la fecha de «Última actualización» al principio de esta política</li>
+            <li>Los cambios importantes se comunicarán a través de la App o de las notas de actualización del App Store</li>
+            <li>El uso continuado de la App tras los cambios implica la aceptación de la política actualizada</li>
+        </ul>
+
+        <h2>12. Conservación de los datos</h2>
+        <p>Sus datos de oración se conservan en su dispositivo (y en su almacenamiento privado de iCloud si la sincronización está activada) hasta que usted:</p>
+        <ul>
+            <li>Elimine manualmente elementos concretos dentro de la App</li>
+            <li>Elimine la App de todos sus dispositivos</li>
+            <li>Restaure su dispositivo sin recuperar una copia de seguridad</li>
+            <li>Cierre sesión en iCloud y elimine los datos locales</li>
+        </ul>
+        <p>No tenemos acceso a sus datos y no podemos eliminarlos a distancia. Si utiliza la sincronización con iCloud, sus datos permanecerán en su almacenamiento privado de iCloud hasta que se eliminen de todos los dispositivos o hasta que gestione directamente su almacenamiento de iCloud.</p>
+
+        <h2>13. Contacto</h2>
+        <p>Si tiene preguntas sobre esta Política de privacidad o sobre cómo se tratan sus datos, póngase en contacto con nosotros:</p>
+        <ul>
+            <li><strong>Correo electrónico:</strong> <a href="mailto:support@prayprayertracker.eu">support@prayprayertracker.eu</a></li>
+            <li><strong>Nombre de la App:</strong> Pray: Christian Prayer Tracker</li>
+            <li><strong>Desarrollador:</strong> Yoan-Marko Iliev</li>
+        </ul>
+
+        <h2>14. Derechos de privacidad en California</h2>
+        <p>En virtud de la ley «Shine the Light» de California, los residentes de California pueden solicitar información sobre la divulgación de su información personal a terceros. Como no recopilamos ni compartimos información personal, no hay información que divulgar.</p>
+
+        <h2>15. Usuarios europeos (RGPD)</h2>
+        <p>Si se encuentra en el Espacio Económico Europeo (EEE), tiene derechos en virtud del Reglamento General de Protección de Datos (RGPD):</p>
+        <ul>
+            <li><strong>Derecho de acceso:</strong> todos sus datos son accesibles dentro de la App</li>
+            <li><strong>Derecho de rectificación:</strong> puede editar sus datos en cualquier momento</li>
+            <li><strong>Derecho de supresión:</strong> puede eliminar sus datos borrando elementos o desinstalando la App</li>
+            <li><strong>Derecho a la portabilidad de los datos:</strong> puede exportar sus estadísticas</li>
+        </ul>
+        <p>Dado que todos los datos se almacenan localmente, usted ejerce estos derechos directamente a través de la App.</p>
+
+        <div class="footer">
+            <p>Pray: Christian Prayer Tracker – Su vida de oración, registrada en privado</p>
+            <p>&copy; 2026 Yoan-Marko Iliev. Todos los derechos reservados.</p>
+        </div>
+    </div>
+</body>
+</html>

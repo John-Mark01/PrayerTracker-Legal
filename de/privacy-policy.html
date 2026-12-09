@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datenschutzerklärung - Pray: Christian Prayer Tracker</title>
+    <link rel="alternate" hreflang="en" href="https://prayprayertracker.eu/privacy-policy.html">
+    <link rel="alternate" hreflang="de" href="https://prayprayertracker.eu/de/privacy-policy.html">
+    <link rel="alternate" hreflang="fr" href="https://prayprayertracker.eu/fr/privacy-policy.html">
+    <link rel="alternate" hreflang="es" href="https://prayprayertracker.eu/es/privacy-policy.html">
+    <link rel="alternate" hreflang="pt" href="https://prayprayertracker.eu/pt/privacy-policy.html">
+    <link rel="alternate" hreflang="x-default" href="https://prayprayertracker.eu/privacy-policy.html">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f7;
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .container {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #1d1d1f;
+            font-size: 32px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        h2 {
+            color: #1d1d1f;
+            font-size: 24px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        h3 {
+            color: #1d1d1f;
+            font-size: 18px;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #515154;
+        }
+
+        ul {
+            margin-bottom: 15px;
+            margin-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            color: #515154;
+        }
+
+        .last-updated {
+            color: #86868b;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        .highlight {
+            background: #f5f5f7;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            border-left: 4px solid #00A0D7;
+        }
+
+        a {
+            color: #00A0D7;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #d2d2d7;
+            color: #86868b;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+
+            h2 {
+                font-size: 22px;
+            }
+        }
+
+        .lang-switch {
+            display: flex;
+            justify-content: flex-end;
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        .lang-switch details {
+            position: relative;
+        }
+
+        .lang-switch summary {
+            list-style: none;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 14px;
+            border-radius: 999px;
+            background: #f5f5f7;
+            border: 1px solid #d2d2d7;
+            font-size: 14px;
+            font-weight: 500;
+            color: #1d1d1f;
+            user-select: none;
+        }
+
+        .lang-switch summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .lang-switch summary::after {
+            content: "\25BE";
+            font-size: 12px;
+            color: #86868b;
+        }
+
+        .lang-switch summary:hover,
+        .lang-switch details[open] summary {
+            border-color: #00A0D7;
+        }
+
+        .lang-switch ul {
+            position: absolute;
+            right: 0;
+            top: calc(100% + 6px);
+            min-width: 170px;
+            margin: 0;
+            padding: 6px;
+            list-style: none;
+            background: #fff;
+            border: 1px solid #d2d2d7;
+            border-radius: 10px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+            z-index: 10;
+        }
+
+        .lang-switch li {
+            margin: 0;
+        }
+
+        .lang-switch a {
+            display: block;
+            padding: 8px 12px;
+            border-radius: 6px;
+            color: #1d1d1f;
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        .lang-switch a:hover {
+            background: #f5f5f7;
+            text-decoration: none;
+        }
+
+        .lang-switch a[aria-current] {
+            color: #00A0D7;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav class="lang-switch" aria-label="Sprache">
+            <details>
+                <summary>&#127760; Deutsch</summary>
+                <ul>
+                    <li><a href="../privacy-policy.html" hreflang="en" lang="en">English</a></li>
+                    <li><a href="privacy-policy.html" hreflang="de" lang="de" aria-current="page">Deutsch</a></li>
+                    <li><a href="../fr/privacy-policy.html" hreflang="fr" lang="fr">Français</a></li>
+                    <li><a href="../es/privacy-policy.html" hreflang="es" lang="es">Español</a></li>
+                    <li><a href="../pt/privacy-policy.html" hreflang="pt" lang="pt">Português</a></li>
+                </ul>
+            </details>
+        </nav>
+
+        <h1>Datenschutzerklärung</h1>
+        <p class="last-updated">Zuletzt aktualisiert: 27. März 2026<br><em>Diese Übersetzung dient nur der Information. Bei Abweichungen ist die englische Fassung maßgeblich.</em></p>
+
+        <div class="highlight">
+            <p><strong>Ihre Privatsphäre ist uns wichtig:</strong> Pray: Christian Prayer Tracker wurde mit Blick auf den Datenschutz entwickelt. Alle Ihre Gebetsdaten bleiben auf Ihrem Gerät und werden (falls aktiviert) privat mit Ihrem iCloud-Konto synchronisiert. Wir erfassen keine personenbezogenen Daten, greifen nicht darauf zu und geben sie nicht an Dritte weiter.</p>
+        </div>
+
+        <h2>1. Einleitung</h2>
+        <p>Willkommen bei Pray: Christian Prayer Tracker („wir“, „unser“ oder „uns“). Diese Datenschutzerklärung erläutert, wie wir mit Ihren Informationen umgehen, wenn Sie unsere iOS-App Pray: Christian Prayer Tracker (die „App“) nutzen.</p>
+        <p>Wir setzen uns für den Schutz Ihrer Privatsphäre ein. Diese Erklärung beschreibt, welche Daten wir erfassen, wie wir sie verwenden und welche Rechte Sie in Bezug auf Ihre Informationen haben.</p>
+
+        <h2>2. Welche Informationen wir erfassen</h2>
+
+        <h3>2.1 Von Ihnen bereitgestellte Informationen</h3>
+        <p>Prayer Tracker speichert folgende Informationen lokal auf Ihrem Gerät:</p>
+        <ul>
+            <li><strong>Gebetsanliegen:</strong> Gebetstitel, Untertitel, Symbole, Farben und Zeitstempel, die Sie erstellen</li>
+            <li><strong>Gebetseinträge:</strong> Aufzeichnungen darüber, wann Sie gebetet haben, einschließlich Zeitstempeln und optionaler Notizen</li>
+            <li><strong>Gebetswecker:</strong> Erinnerungszeiten, Dauer und Benachrichtigungseinstellungen</li>
+            <li><strong>Statistiken:</strong> Ihre Gebetsserien, Gesamtzahl der Check-ins und Aktivitätsverlauf</li>
+            <li><strong>App-Einstellungen:</strong> Ihre Präferenzen für Benachrichtigungen, Kalenderintegration und App-Verhalten</li>
+        </ul>
+        <p><strong>Wichtig:</strong> Alle diese Daten werden lokal auf Ihrem Gerät mit Apples SwiftData-Framework gespeichert und optional mit Ihrem privaten iCloud-Speicher synchronisiert. Wir haben keinen Zugriff auf diese Daten, und sie werden weder an unsere Server noch an Dritte übermittelt.</p>
+
+        <h3>2.2 Informationen, die wir nicht erfassen</h3>
+        <p>Wir erfassen ausdrücklich <strong>nicht</strong>:</p>
+        <ul>
+            <li>Personenbezogene Identifikationsdaten (Name, E-Mail-Adresse, Telefonnummer)</li>
+            <li>Standortdaten</li>
+            <li>Analyse- oder Nutzungsstatistiken</li>
+            <li>Geräteinformationen über das hinaus, was iOS für die Funktion der App benötigt</li>
+            <li>Den Inhalt Ihrer Gebete oder Gebetsnotizen</li>
+        </ul>
+
+        <h3>2.3 Automatisch erfasste Informationen</h3>
+        <p>Wir verwenden keine Analysedienste und erfassen keine automatisch generierten Nutzungsdaten.</p>
+
+        <h2>3. Wie wir Ihre Informationen verwenden</h2>
+        <p>Die lokal auf Ihrem Gerät gespeicherten Informationen werden ausschließlich verwendet, um:</p>
+        <ul>
+            <li>Ihre Gebetsliste und Ihren Gebetsverlauf anzuzeigen</li>
+            <li>Lokale Benachrichtigungen für Gebetswecker zu senden</li>
+            <li>Optionale Kalenderereignisse für Ihre Gebetszeiten zu erstellen</li>
+            <li>Gebetsinformationen in Widgets und Live-Aktivitäten anzuzeigen</li>
+            <li>Gebetsstatistiken und -serien zu berechnen</li>
+        </ul>
+
+        <h2>4. Datenspeicherung und Sicherheit</h2>
+
+        <h3>4.1 Lokale Speicherung</h3>
+        <p>Alle Ihre Gebetsdaten werden lokal auf Ihrem Gerät gespeichert mithilfe von:</p>
+        <ul>
+            <li><strong>SwiftData:</strong> Apples sicheres Framework zur Datenspeicherung</li>
+            <li><strong>App-Group-Container:</strong> Sicherer gemeinsamer Speicher, über den die Haupt-App, Widgets und Live-Aktivitäten auf Ihre Gebetsdaten zugreifen können</li>
+            <li><strong>UserDefaults:</strong> Für App-Präferenzen und Einstellungen</li>
+        </ul>
+
+        <h3>4.2 iCloud-Synchronisierung (optional)</h3>
+        <p>Prayer Tracker bietet eine optionale iCloud-Synchronisierung über Apples CloudKit-Framework, um Ihre Gebetsdaten auf all Ihren Apple-Geräten (iPhone, iPad, Mac) synchron zu halten.</p>
+        <ul>
+            <li><strong>Funktionsweise:</strong> Wenn Sie auf Ihrem Gerät bei iCloud angemeldet sind, werden Ihre Gebetsdaten automatisch mit Ihrem privaten iCloud-Speicher synchronisiert und erscheinen auf allen Geräten, die mit demselben iCloud-Konto angemeldet sind</li>
+            <li><strong>Datenschutz:</strong> Ihre Daten werden in Ihrem privaten CloudKit-Container gespeichert – wir haben keinen Zugriff darauf</li>
+            <li><strong>Kontrolle:</strong> Sie können die iCloud-Synchronisierung deaktivieren, indem Sie sich in den iOS-Einstellungen von iCloud abmelden</li>
+            <li><strong>Sicherheit:</strong> Alle Daten werden von Apples CloudKit-Dienst bei der Übertragung und im Ruhezustand verschlüsselt</li>
+        </ul>
+        <p>Für den Umgang mit iCloud-Daten gilt die Datenschutzrichtlinie von Apple: <a href="https://www.apple.com/legal/privacy/" target="_blank">https://www.apple.com/legal/privacy/</a></p>
+
+        <h3>4.3 iCloud-Backup</h3>
+        <p>Zusätzlich zur iCloud-Synchronisierung können Ihre Gebetsdaten im iCloud-Backup Ihres Geräts enthalten sein, wenn iCloud-Backup auf Ihrem Gerät aktiviert ist. Dies wird über Ihre iOS-Einstellungen gesteuert.</p>
+
+        <h3>4.4 Datensicherheit</h3>
+        <p>Wir ergreifen angemessene Maßnahmen zum Schutz Ihrer Daten:</p>
+        <ul>
+            <li>Alle Daten werden mit Apples sicheren Speichermechanismen gespeichert</li>
+            <li>App-Daten sind durch die integrierten Sicherheitsfunktionen von iOS geschützt</li>
+            <li>Wir übertragen Ihre Gebetsdaten nicht über das Internet</li>
+        </ul>
+
+        <h2>5. Angeforderte Berechtigungen</h2>
+
+        <h3>5.1 Mitteilungen</h3>
+        <p><strong>Zweck:</strong> Um Ihnen lokale Erinnerungen für Ihre Gebetswecker zu den von Ihnen festgelegten Zeiten zu senden.</p>
+        <p><strong>Worauf wir zugreifen:</strong> Die Berechtigung, Mitteilungen auf Ihrem Gerät anzuzeigen.</p>
+        <p><strong>Was wir nicht tun:</strong> Wir senden keine Push-Mitteilungen von einem Server. Alle Mitteilungen werden lokal auf Ihrem Gerät erzeugt.</p>
+
+        <h3>5.2 Kalenderzugriff (optional)</h3>
+        <p><strong>Zweck:</strong> Um wiederkehrende Kalenderereignisse für Ihre Gebetszeiten zu erstellen, wenn Sie diese Funktion aktivieren.</p>
+        <p><strong>Worauf wir zugreifen:</strong> Die Berechtigung, Ereignisse im Kalender Ihres Geräts zu erstellen und zu verwalten.</p>
+        <p><strong>Was wir nicht tun:</strong> Wir erstellen nur Ereignisse, die Sie ausdrücklich anfordern. Wir lesen, ändern oder löschen keine anderen Kalenderereignisse.</p>
+
+        <h2>6. Dienste Dritter</h2>
+
+        <h3>6.1 RevenueCat (In-App-Käufe)</h3>
+        <p>Wir verwenden RevenueCat zur Abwicklung von In-App-Käufen und Abonnements (sofern verfügbar). Wenn Sie einen Kauf tätigen:</p>
+        <ul>
+            <li>erhält RevenueCat Transaktionsinformationen von Apple</li>
+            <li>verarbeitet RevenueCat Ihren Kauf, um den Abonnementstatus zu überprüfen</li>
+            <li>gilt für den Umgang von RevenueCat mit diesen Daten dessen Datenschutzrichtlinie: <a href="https://www.revenuecat.com/privacy" target="_blank">https://www.revenuecat.com/privacy</a></li>
+        </ul>
+        <p>Wir erhalten oder speichern keine Zahlungsinformationen. Die gesamte Zahlungsabwicklung erfolgt sicher über Apple.</p>
+
+        <h3>6.2 Apple-Dienste</h3>
+        <p>Die App verwendet Standard-Frameworks und -Dienste von iOS:</p>
+        <ul>
+            <li><strong>App Store:</strong> Für den Vertrieb der App und In-App-Käufe</li>
+            <li><strong>CloudKit:</strong> Für die optionale iCloud-Synchronisierung zwischen Ihren Geräten</li>
+            <li><strong>Mitteilungen:</strong> Für lokale Gebetserinnerungen</li>
+            <li><strong>Kalender:</strong> Für die optionale Kalenderintegration</li>
+            <li><strong>WidgetKit:</strong> Für Widgets auf dem Home-Bildschirm</li>
+            <li><strong>Live-Aktivitäten:</strong> Für Gebets-Timer in der Dynamic Island und auf dem Sperrbildschirm</li>
+            <li><strong>TipKit:</strong> Für hilfreiche Tipps und Hinweise in der App</li>
+        </ul>
+        <p>Diese Dienste unterliegen der Datenschutzrichtlinie von Apple: <a href="https://www.apple.com/legal/privacy/" target="_blank">https://www.apple.com/legal/privacy/</a></p>
+
+        <h2>7. Weitergabe und Offenlegung von Daten</h2>
+        <p>Wir verkaufen, tauschen oder übertragen Ihre Informationen nicht an Dritte. Ihre Gebetsdaten verlassen Ihr Gerät nur:</p>
+        <ul>
+            <li>wenn sie über CloudKit mit Ihrem privaten iCloud-Speicher synchronisiert werden (sofern Sie bei iCloud angemeldet sind)</li>
+            <li>wenn sie in Ihrem iCloud-Backup enthalten sind (sofern in den iOS-Einstellungen aktiviert)</li>
+            <li>wenn Sie Statistiken oder Inhalte ausdrücklich über das iOS-Teilen-Menü teilen</li>
+        </ul>
+        <p>Wir haben keinen Zugriff auf Ihre iCloud-Daten oder Backups. Wir können Informationen offenlegen, wenn dies gesetzlich vorgeschrieben ist oder zum Schutz unserer Rechte erforderlich ist – da wir Ihre Daten jedoch nicht erfassen, gibt es nichts offenzulegen.</p>
+
+        <h2>8. Ihre Rechte und Wahlmöglichkeiten</h2>
+
+        <h3>8.1 Zugriff und Kontrolle</h3>
+        <p>Sie haben die vollständige Kontrolle über Ihre Daten:</p>
+        <ul>
+            <li><strong>Daten ansehen:</strong> Alle Ihre Daten sind in der App sichtbar</li>
+            <li><strong>Daten bearbeiten:</strong> Sie können jedes Gebetsanliegen, jeden Eintrag und jeden Wecker jederzeit bearbeiten oder löschen</li>
+            <li><strong>Daten exportieren:</strong> Sie können Ihre Gebetsstatistiken über die Teilen-Funktionen der App exportieren</li>
+        </ul>
+
+        <h3>8.2 Ihre Daten löschen</h3>
+        <p>So löschen Sie alle Ihre Daten dauerhaft:</p>
+        <ol>
+            <li>Löschen Sie einzelne Gebete, Einträge oder Wecker in der App, ODER</li>
+            <li>Löschen Sie die Prayer-Tracker-App von Ihrem Gerät – dadurch werden alle lokal gespeicherten Daten entfernt</li>
+        </ol>
+        <p>Wenn Sie Ihre Daten in iCloud gesichert haben, müssen Sie Backups ggf. separat über die iOS-Einstellungen verwalten.</p>
+
+        <h3>8.3 Berechtigungen verwalten</h3>
+        <p>Sie können Berechtigungen jederzeit widerrufen:</p>
+        <ul>
+            <li><strong>iCloud-Synchronisierung:</strong> Einstellungen → [Ihr Name] → iCloud (abmelden, um die Synchronisierung zu deaktivieren)</li>
+            <li><strong>Mitteilungen:</strong> Einstellungen → Prayer Tracker → Mitteilungen</li>
+            <li><strong>Kalender:</strong> Einstellungen → Prayer Tracker → Kalender</li>
+        </ul>
+        <p>Die App weist Sie in den Einstellungen darauf hin, wenn Sie nicht bei iCloud angemeldet sind und die Datensynchronisierung nicht verfügbar ist.</p>
+
+        <h2>9. Datenschutz bei Kindern</h2>
+        <p>Pray: Christian Prayer Tracker erfasst wissentlich keine Informationen von Kindern unter 13 Jahren. Die App erfordert keine Registrierung und erfasst keine personenbezogenen Daten. Eltern und Erziehungsberechtigte können die App mit oder für ihre Kinder verwenden; alle Daten verbleiben lokal auf dem Gerät.</p>
+
+        <h2>10. Internationale Nutzer</h2>
+        <p>Pray: Christian Prayer Tracker wird von Europa aus entwickelt und betrieben. Da alle Daten lokal auf Ihrem Gerät und optional in Ihrem privaten iCloud-Speicher gespeichert werden, gelten die Datenschutzgesetze Ihres Landes bzw. Ihrer Region. Wir übertragen keine Daten ins Ausland oder an unsere Server.</p>
+
+        <h2>11. Änderungen dieser Datenschutzerklärung</h2>
+        <p>Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren. In diesem Fall:</p>
+        <ul>
+            <li>aktualisieren wir das Datum „Zuletzt aktualisiert“ oben in dieser Erklärung</li>
+            <li>werden wesentliche Änderungen über die App oder die Update-Hinweise im App Store mitgeteilt</li>
+            <li>gilt die weitere Nutzung der App nach den Änderungen als Zustimmung zur aktualisierten Erklärung</li>
+        </ul>
+
+        <h2>12. Datenaufbewahrung</h2>
+        <p>Ihre Gebetsdaten bleiben auf Ihrem Gerät (und, bei aktivierter Synchronisierung, in Ihrem privaten iCloud-Speicher) gespeichert, bis Sie:</p>
+        <ul>
+            <li>bestimmte Elemente in der App manuell löschen</li>
+            <li>die App von all Ihren Geräten löschen</li>
+            <li>Ihr Gerät zurücksetzen, ohne ein Backup wiederherzustellen</li>
+            <li>sich von iCloud abmelden und die lokalen Daten löschen</li>
+        </ul>
+        <p>Wir haben keinen Zugriff auf Ihre Daten und können sie nicht aus der Ferne löschen. Wenn Sie die iCloud-Synchronisierung nutzen, verbleiben Ihre Daten in Ihrem privaten iCloud-Speicher, bis sie von allen Geräten gelöscht werden oder Sie Ihren iCloud-Speicher direkt verwalten.</p>
+
+        <h2>13. Kontakt</h2>
+        <p>Wenn Sie Fragen zu dieser Datenschutzerklärung oder zum Umgang mit Ihren Daten haben, kontaktieren Sie uns bitte:</p>
+        <ul>
+            <li><strong>E-Mail:</strong> <a href="mailto:support@prayprayertracker.eu">support@prayprayertracker.eu</a></li>
+            <li><strong>App-Name:</strong> Pray: Christian Prayer Tracker</li>
+            <li><strong>Entwickler:</strong> Yoan-Marko Iliev</li>
+        </ul>
+
+        <h2>14. Datenschutzrechte in Kalifornien</h2>
+        <p>Nach dem kalifornischen „Shine the Light“-Gesetz können Einwohner Kaliforniens Auskunft über die Weitergabe personenbezogener Daten an Dritte verlangen. Da wir keine personenbezogenen Daten erfassen oder weitergeben, gibt es keine Informationen offenzulegen.</p>
+
+        <h2>15. Nutzer in Europa (DSGVO)</h2>
+        <p>Wenn Sie sich im Europäischen Wirtschaftsraum (EWR) befinden, haben Sie Rechte nach der Datenschutz-Grundverordnung (DSGVO):</p>
+        <ul>
+            <li><strong>Recht auf Auskunft:</strong> Alle Ihre Daten sind in der App zugänglich</li>
+            <li><strong>Recht auf Berichtigung:</strong> Sie können Ihre Daten jederzeit bearbeiten</li>
+            <li><strong>Recht auf Löschung:</strong> Sie können Ihre Daten löschen, indem Sie Elemente löschen oder die App deinstallieren</li>
+            <li><strong>Recht auf Datenübertragbarkeit:</strong> Sie können Ihre Statistiken exportieren</li>
+        </ul>
+        <p>Da alle Daten lokal gespeichert werden, üben Sie diese Rechte direkt über die App aus.</p>
+
+        <div class="footer">
+            <p>Pray: Christian Prayer Tracker – Ihr Gebetsleben, privat begleitet</p>
+            <p>&copy; 2026 Yoan-Marko Iliev. Alle Rechte vorbehalten.</p>
+        </div>
+    </div>
+</body>
+</html>
